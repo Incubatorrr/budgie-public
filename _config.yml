@@ -1,0 +1,10 @@
+title: Budgie
+description: Учёт трат по уведомлениям — все данные остаются на устройстве
+lang: ru
+theme: jekyll-theme-primer
+markdown: kramdown
+kramdown:
+  input: GFM
+
+exclude:
+  - README.md
