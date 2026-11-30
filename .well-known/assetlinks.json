@@ -1,0 +1,26 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ru.budgie.app",
+      "sha256_cert_fingerprints": [
+        "EE:4A:56:E8:45:1F:68:FF:27:93:A3:DE:D4:81:49:06:57:C0:87:52:EC:29:A4:9B:D8:EC:1C:D6:5C:B8:A2:88"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ru.budgie.app.sandbox",
+      "sha256_cert_fingerprints": [
+        "EE:4A:56:E8:45:1F:68:FF:27:93:A3:DE:D4:81:49:06:57:C0:87:52:EC:29:A4:9B:D8:EC:1C:D6:5C:B8:A2:88"
+      ]
+    }
+  }
+]
