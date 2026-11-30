@@ -8,3 +8,6 @@ kramdown:
 
 exclude:
   - README.md
+
+include:
+  - .well-known
